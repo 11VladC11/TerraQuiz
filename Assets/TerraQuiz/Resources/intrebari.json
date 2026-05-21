@@ -1,0 +1,304 @@
+{
+  "intrebari": [
+    {
+      "id": "fr_1",
+      "regiune": "fr",
+      "categorie": "capitale",
+      "dificultate": "usor",
+      "enunt": "Care este capitala Frantei?",
+      "variante": [
+        "Paris",
+        "Lyon",
+        "Marsilia",
+        "Nisa"
+      ],
+      "raspuns_corect": 0,
+      "explicatie": "Paris este capitala Frantei."
+    },
+    {
+      "id": "it_1",
+      "regiune": "it",
+      "categorie": "capitale",
+      "dificultate": "usor",
+      "enunt": "Care este capitala Italiei?",
+      "variante": [
+        "Roma",
+        "Milano",
+        "Torino",
+        "Napoli"
+      ],
+      "raspuns_corect": 0,
+      "explicatie": "Roma este capitala Italiei."
+    },
+    {
+      "id": "de_1",
+      "regiune": "de",
+      "categorie": "capitale",
+      "dificultate": "usor",
+      "enunt": "Care este capitala Germaniei?",
+      "variante": [
+        "Berlin",
+        "Munchen",
+        "Hamburg",
+        "Bonn"
+      ],
+      "raspuns_corect": 0,
+      "explicatie": "Berlin este capitala Germaniei."
+    },
+    {
+      "id": "ro_1",
+      "regiune": "ro",
+      "categorie": "capitale",
+      "dificultate": "usor",
+      "enunt": "Care este capitala Romaniei?",
+      "variante": [
+        "Bucuresti",
+        "Iasi",
+        "Cluj-Napoca",
+        "Timisoara"
+      ],
+      "raspuns_corect": 0,
+      "explicatie": "Bucuresti este capitala Romaniei."
+    },
+    {
+      "id": "md_1",
+      "regiune": "md",
+      "categorie": "capitale",
+      "dificultate": "usor",
+      "enunt": "Care este capitala Republicii Moldova?",
+      "variante": [
+        "Chisinau",
+        "Balti",
+        "Tiraspol",
+        "Cahul"
+      ],
+      "raspuns_corect": 0,
+      "explicatie": "Chisinau este capitala Republicii Moldova."
+    },
+    {
+      "id": "uk_1",
+      "regiune": "uk",
+      "categorie": "capitale",
+      "dificultate": "usor",
+      "enunt": "Care este capitala Regatului Unit?",
+      "variante": [
+        "Londra",
+        "Edinburgh",
+        "Cardiff",
+        "Manchester"
+      ],
+      "raspuns_corect": 0,
+      "explicatie": "Londra este capitala Regatului Unit."
+    },
+    {
+      "id": "us_1",
+      "regiune": "us",
+      "categorie": "capitale",
+      "dificultate": "usor",
+      "enunt": "Care este capitala Statelor Unite ale Americii?",
+      "variante": [
+        "Washington, D.C.",
+        "New York",
+        "Los Angeles",
+        "Chicago"
+      ],
+      "raspuns_corect": 0,
+      "explicatie": "Washington, D.C. este capitala SUA."
+    },
+    {
+      "id": "ca_1",
+      "regiune": "ca",
+      "categorie": "capitale",
+      "dificultate": "mediu",
+      "enunt": "Care este capitala Canadei?",
+      "variante": [
+        "Ottawa",
+        "Toronto",
+        "Vancouver",
+        "Montreal"
+      ],
+      "raspuns_corect": 0,
+      "explicatie": "Ottawa este capitala Canadei."
+    },
+    {
+      "id": "br_1",
+      "regiune": "br",
+      "categorie": "capitale",
+      "dificultate": "mediu",
+      "enunt": "Care este capitala Braziliei?",
+      "variante": [
+        "Brasilia",
+        "Rio de Janeiro",
+        "Sao Paulo",
+        "Salvador"
+      ],
+      "raspuns_corect": 0,
+      "explicatie": "Brasilia este capitala Braziliei."
+    },
+    {
+      "id": "cn_1",
+      "regiune": "cn",
+      "categorie": "capitale",
+      "dificultate": "usor",
+      "enunt": "Care este capitala Chinei?",
+      "variante": [
+        "Beijing",
+        "Shanghai",
+        "Shenzhen",
+        "Guangzhou"
+      ],
+      "raspuns_corect": 0,
+      "explicatie": "Beijing este capitala Chinei."
+    },
+    {
+      "id": "jp_1",
+      "regiune": "jp",
+      "categorie": "capitale",
+      "dificultate": "usor",
+      "enunt": "Care este capitala Japoniei?",
+      "variante": [
+        "Tokyo",
+        "Kyoto",
+        "Osaka",
+        "Nara"
+      ],
+      "raspuns_corect": 0,
+      "explicatie": "Tokyo este capitala Japoniei."
+    },
+    {
+      "id": "au_1",
+      "regiune": "au",
+      "categorie": "capitale",
+      "dificultate": "mediu",
+      "enunt": "Care este capitala Australiei?",
+      "variante": [
+        "Canberra",
+        "Sydney",
+        "Melbourne",
+        "Perth"
+      ],
+      "raspuns_corect": 0,
+      "explicatie": "Canberra este capitala Australiei."
+    },
+    {
+      "id": "tr_1",
+      "regiune": "tr",
+      "categorie": "capitale",
+      "dificultate": "mediu",
+      "enunt": "Care este capitala Turciei?",
+      "variante": [
+        "Ankara",
+        "Istanbul",
+        "Izmir",
+        "Bursa"
+      ],
+      "raspuns_corect": 0,
+      "explicatie": "Ankara este capitala Turciei."
+    },
+    {
+      "id": "gr_1",
+      "regiune": "gr",
+      "categorie": "istorie",
+      "dificultate": "usor",
+      "enunt": "Ce oras este asociat cu Acropolele celebre din Grecia?",
+      "variante": [
+        "Atena",
+        "Sparta",
+        "Patras",
+        "Corint"
+      ],
+      "raspuns_corect": 0,
+      "explicatie": "Acropolele celebre se afla in Atena."
+    },
+    {
+      "id": "eg_1",
+      "regiune": "eg",
+      "categorie": "cultura",
+      "dificultate": "usor",
+      "enunt": "Langa ce oras se afla piramidele de la Giza?",
+      "variante": [
+        "Cairo",
+        "Alexandria",
+        "Luxor",
+        "Aswan"
+      ],
+      "raspuns_corect": 0,
+      "explicatie": "Giza se afla langa Cairo."
+    },
+    {
+      "id": "in_1",
+      "regiune": "in",
+      "categorie": "capitale",
+      "dificultate": "usor",
+      "enunt": "Care este capitala Indiei?",
+      "variante": [
+        "New Delhi",
+        "Mumbai",
+        "Kolkata",
+        "Chennai"
+      ],
+      "raspuns_corect": 0,
+      "explicatie": "New Delhi este capitala Indiei."
+    },
+    {
+      "id": "ru_1",
+      "regiune": "ru",
+      "categorie": "capitale",
+      "dificultate": "usor",
+      "enunt": "Care este capitala Rusiei?",
+      "variante": [
+        "Moscova",
+        "Sankt Petersburg",
+        "Kazan",
+        "Soci"
+      ],
+      "raspuns_corect": 0,
+      "explicatie": "Moscova este capitala Rusiei."
+    },
+    {
+      "id": "es_1",
+      "regiune": "es",
+      "categorie": "capitale",
+      "dificultate": "usor",
+      "enunt": "Care este capitala Spaniei?",
+      "variante": [
+        "Madrid",
+        "Barcelona",
+        "Valencia",
+        "Sevilla"
+      ],
+      "raspuns_corect": 0,
+      "explicatie": "Madrid este capitala Spaniei."
+    },
+    {
+      "id": "fallback_1",
+      "regiune": "xx",
+      "categorie": "geografie",
+      "dificultate": "usor",
+      "enunt": "Ce reprezinta Ecuatorul?",
+      "variante": [
+        "Linia imaginara care imparte Pamantul in emisfera nordica si sudica",
+        "Cel mai lung fluviu",
+        "Un lant muntos",
+        "Un tip de clima"
+      ],
+      "raspuns_corect": 0,
+      "explicatie": "Ecuatorul este linia imaginara de la 0 grade latitudine."
+    },
+    {
+      "id": "fallback_2",
+      "regiune": "xx",
+      "categorie": "geografie",
+      "dificultate": "usor",
+      "enunt": "Care continent are cea mai mare suprafata?",
+      "variante": [
+        "Asia",
+        "Africa",
+        "Europa",
+        "Australia"
+      ],
+      "raspuns_corect": 0,
+      "explicatie": "Asia este cel mai mare continent dupa suprafata."
+    }
+  ]
+}
