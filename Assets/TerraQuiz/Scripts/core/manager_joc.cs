@@ -15,6 +15,9 @@ public class manager_joc : MonoBehaviour
     public int teritorii_adversar;
     public int lant_corect;
 
+    public int scor_tinta_castig = 100;
+    private bool joc_terminat;
+
     private void Awake()
     {
         instanta = this;
@@ -22,6 +25,8 @@ public class manager_joc : MonoBehaviour
 
     private void Start()
     {
+        terra_audio.Get();
+
         if (quiz == null)
         {
             quiz = manager_quiz.instanta;
@@ -38,7 +43,46 @@ public class manager_joc : MonoBehaviour
         }
 
         recalculeaza_teritorii();
+
+        if (hud != null)
+        {
+            hud.seteaza_tinta(scor_tinta_castig);
+        }
+
         actualizeaza_hud();
+
+        if (ui_manager.instanta != null)
+        {
+            stare = stare_joc.meniu;
+            ui_manager.instanta.afiseaza_meniu();
+        }
+        else
+        {
+            stare = stare_joc.harta;
+        }
+    }
+
+    public void incepe_joc(string dificultate, int tinta)
+    {
+        if (quiz != null)
+        {
+            quiz.dificultate_curenta = dificultate;
+        }
+
+        if (manager_intrebari.instanta != null)
+        {
+            manager_intrebari.instanta.reseteaza_folosite();
+        }
+
+        scor_tinta_castig = tinta;
+        joc_terminat = false;
+
+        if (hud != null)
+        {
+            hud.seteaza_tinta(tinta);
+        }
+
+        stare = stare_joc.harta;
     }
 
     public void selecteaza_teritoriu(teritoriu zona)
@@ -80,6 +124,7 @@ public class manager_joc : MonoBehaviour
 
             zona.seteaza_stare(stare_teritoriu.jucator);
             scor_jucator += puncte;
+            terra_audio.Cucerire();
         }
         else
         {
@@ -96,6 +141,12 @@ public class manager_joc : MonoBehaviour
 
         recalculeaza_teritorii();
         actualizeaza_hud();
+
+        if (!joc_terminat && (scor_jucator >= scor_tinta_castig || scor_adversar >= scor_tinta_castig))
+        {
+            joc_terminat = true;
+            stare = stare_joc.finalizat;
+        }
 
         string raspuns_dat = index_raspuns >= 0 && intrebare_curenta.variante != null && index_raspuns < intrebare_curenta.variante.Length
             ? intrebare_curenta.variante[index_raspuns]
@@ -122,20 +173,22 @@ public class manager_joc : MonoBehaviour
 
         if (ui_manager.instanta != null)
         {
-            string titlu = corect
-                ? "ai cucerit " + zona.nume_afisat
-                : "ai pierdut runda";
-
-            string detalii = "raspuns corect: " + raspuns_corect
-                + "\n" + intrebare_curenta.explicatie
-                + "\npuncte: " + puncte;
-
-            ui_manager.instanta.afiseaza_feedback(titlu, detalii, corect);
+            string nume = nume_tari.nume(zona.id_regiune);
+            string titlu = corect ? "Ai cucerit " + nume + "!" : "Ai pierdut runda!";
+            ui_manager.instanta.afiseaza_feedback(titlu, corect, intrebare_curenta.explicatie, puncte);
         }
     }
 
     public void revino_la_harta()
     {
+        camera_focus.Inapoi();
+
+        if (joc_terminat)
+        {
+            afiseaza_rezultat_final();
+            return;
+        }
+
         stare = stare_joc.harta;
 
         if (ui_manager.instanta != null)
@@ -144,6 +197,37 @@ public class manager_joc : MonoBehaviour
         }
 
         actualizeaza_hud();
+    }
+
+    private void afiseaza_rezultat_final()
+    {
+        bool castigat = scor_jucator >= scor_tinta_castig && scor_jucator >= scor_adversar;
+        string titlu = castigat ? "Ai câștigat!" : "Ai pierdut!";
+
+        int total = 0;
+        int corecte = 0;
+        if (raport != null && raport.rezultate != null)
+        {
+            total = raport.rezultate.Count;
+            foreach (rezultat_runda r in raport.rezultate)
+            {
+                if (r.corect)
+                {
+                    corecte++;
+                }
+            }
+        }
+
+        string detalii =
+            "Scor final\n" +
+            "TU " + scor_jucator + "    ADV " + scor_adversar + "\n\n" +
+            "Teritorii  " + teritorii_jucator + " : " + teritorii_adversar + "\n" +
+            "Intrebari corecte  " + corecte + " / " + total;
+
+        if (ui_manager.instanta != null)
+        {
+            ui_manager.instanta.afiseaza_rezultat(castigat, titlu, detalii);
+        }
     }
 
     public void recalculeaza_teritorii()

@@ -1,3 +1,4 @@
+using System.Collections;
 using UnityEngine;
 
 [RequireComponent(typeof(Renderer))]
@@ -35,7 +36,53 @@ public class teritoriu : MonoBehaviour
 
     public void seteaza_stare(stare_teritoriu stare_noua)
     {
+        bool cucerit = stare_noua != stare &&
+            (stare_noua == stare_teritoriu.jucator || stare_noua == stare_teritoriu.adversar);
+
         stare = stare_noua;
+
+        if (cucerit && isActiveAndEnabled && gameObject.activeInHierarchy)
+        {
+            StopAllCoroutines();
+            StartCoroutine(flash());
+        }
+        else
+        {
+            aplica_culoare_din_stare();
+        }
+    }
+
+    private Color culoare_stare()
+    {
+        if (stare == stare_teritoriu.jucator) return culoare_jucator;
+        if (stare == stare_teritoriu.adversar) return culoare_adversar;
+        return culoare_neutru;
+    }
+
+    private void seteaza_culoare(Color culoare)
+    {
+        if (randare == null) randare = GetComponent<Renderer>();
+        Material[] materiale = randare.materials;
+        for (int i = 0; i < materiale.Length; i++)
+        {
+            aplica_culoare_material(materiale[i], culoare);
+        }
+    }
+
+    private IEnumerator flash()
+    {
+        Color tinta = culoare_stare();
+        Color start = Color.Lerp(tinta, Color.white, 0.85f);
+
+        float t = 0f;
+        float dur = 0.55f;
+        while (t < dur)
+        {
+            t += Time.deltaTime;
+            seteaza_culoare(Color.Lerp(start, tinta, t / dur));
+            yield return null;
+        }
+
         aplica_culoare_din_stare();
     }
 
