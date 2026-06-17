@@ -6,12 +6,7 @@
       "categorie": "capitale",
       "dificultate": "usor",
       "enunt": "Care este capitala Frantei?",
-      "variante": [
-        "Paris",
-        "Lyon",
-        "Marsilia",
-        "Nisa"
-      ],
+      "variante": ["Paris", "Lyon", "Marsilia", "Nisa"],
       "raspuns_corect": 0,
       "explicatie": "Paris este capitala Frantei."
     },
@@ -21,12 +16,7 @@
       "categorie": "capitale",
       "dificultate": "usor",
       "enunt": "Care este capitala Italiei?",
-      "variante": [
-        "Roma",
-        "Milano",
-        "Torino",
-        "Napoli"
-      ],
+      "variante": ["Roma", "Milano", "Torino", "Napoli"],
       "raspuns_corect": 0,
       "explicatie": "Roma este capitala Italiei."
     },
@@ -36,12 +26,7 @@
       "categorie": "capitale",
       "dificultate": "usor",
       "enunt": "Care este capitala Germaniei?",
-      "variante": [
-        "Berlin",
-        "Munchen",
-        "Hamburg",
-        "Bonn"
-      ],
+      "variante": ["Berlin", "Munchen", "Hamburg", "Bonn"],
       "raspuns_corect": 0,
       "explicatie": "Berlin este capitala Germaniei."
     },
@@ -51,12 +36,7 @@
       "categorie": "capitale",
       "dificultate": "usor",
       "enunt": "Care este capitala Romaniei?",
-      "variante": [
-        "Bucuresti",
-        "Iasi",
-        "Cluj-Napoca",
-        "Timisoara"
-      ],
+      "variante": ["Bucuresti", "Iasi", "Cluj-Napoca", "Timisoara"],
       "raspuns_corect": 0,
       "explicatie": "Bucuresti este capitala Romaniei."
     },
@@ -66,12 +46,7 @@
       "categorie": "capitale",
       "dificultate": "usor",
       "enunt": "Care este capitala Republicii Moldova?",
-      "variante": [
-        "Chisinau",
-        "Balti",
-        "Tiraspol",
-        "Cahul"
-      ],
+      "variante": ["Chisinau", "Balti", "Tiraspol", "Cahul"],
       "raspuns_corect": 0,
       "explicatie": "Chisinau este capitala Republicii Moldova."
     },
@@ -81,12 +56,7 @@
       "categorie": "capitale",
       "dificultate": "usor",
       "enunt": "Care este capitala Regatului Unit?",
-      "variante": [
-        "Londra",
-        "Edinburgh",
-        "Cardiff",
-        "Manchester"
-      ],
+      "variante": ["Londra", "Edinburgh", "Cardiff", "Manchester"],
       "raspuns_corect": 0,
       "explicatie": "Londra este capitala Regatului Unit."
     },
@@ -96,12 +66,7 @@
       "categorie": "capitale",
       "dificultate": "usor",
       "enunt": "Care este capitala Statelor Unite ale Americii?",
-      "variante": [
-        "Washington, D.C.",
-        "New York",
-        "Los Angeles",
-        "Chicago"
-      ],
+      "variante": ["Washington, D.C.", "New York", "Los Angeles", "Chicago"],
       "raspuns_corect": 0,
       "explicatie": "Washington, D.C. este capitala SUA."
     },
@@ -111,12 +76,7 @@
       "categorie": "capitale",
       "dificultate": "mediu",
       "enunt": "Care este capitala Canadei?",
-      "variante": [
-        "Ottawa",
-        "Toronto",
-        "Vancouver",
-        "Montreal"
-      ],
+      "variante": ["Ottawa", "Toronto", "Vancouver", "Montreal"],
       "raspuns_corect": 0,
       "explicatie": "Ottawa este capitala Canadei."
     },
@@ -126,12 +86,7 @@
       "categorie": "capitale",
       "dificultate": "mediu",
       "enunt": "Care este capitala Braziliei?",
-      "variante": [
-        "Brasilia",
-        "Rio de Janeiro",
-        "Sao Paulo",
-        "Salvador"
-      ],
+      "variante": ["Brasilia", "Rio de Janeiro", "Sao Paulo", "Salvador"],
       "raspuns_corect": 0,
       "explicatie": "Brasilia este capitala Braziliei."
     },
@@ -141,12 +96,7 @@
       "categorie": "capitale",
       "dificultate": "usor",
       "enunt": "Care este capitala Chinei?",
-      "variante": [
-        "Beijing",
-        "Shanghai",
-        "Shenzhen",
-        "Guangzhou"
-      ],
+      "variante": ["Beijing", "Shanghai", "Shenzhen", "Guangzhou"],
       "raspuns_corect": 0,
       "explicatie": "Beijing este capitala Chinei."
     },
@@ -156,12 +106,7 @@
       "categorie": "capitale",
       "dificultate": "usor",
       "enunt": "Care este capitala Japoniei?",
-      "variante": [
-        "Tokyo",
-        "Kyoto",
-        "Osaka",
-        "Nara"
-      ],
+      "variante": ["Tokyo", "Kyoto", "Osaka", "Nara"],
       "raspuns_corect": 0,
       "explicatie": "Tokyo este capitala Japoniei."
     },
@@ -171,12 +116,7 @@
       "categorie": "capitale",
       "dificultate": "mediu",
       "enunt": "Care este capitala Australiei?",
-      "variante": [
-        "Canberra",
-        "Sydney",
-        "Melbourne",
-        "Perth"
-      ],
+      "variante": ["Canberra", "Sydney", "Melbourne", "Perth"],
       "raspuns_corect": 0,
       "explicatie": "Canberra este capitala Australiei."
     },
@@ -186,12 +126,7 @@
       "categorie": "capitale",
       "dificultate": "mediu",
       "enunt": "Care este capitala Turciei?",
-      "variante": [
-        "Ankara",
-        "Istanbul",
-        "Izmir",
-        "Bursa"
-      ],
+      "variante": ["Ankara", "Istanbul", "Izmir", "Bursa"],
       "raspuns_corect": 0,
       "explicatie": "Ankara este capitala Turciei."
     },
@@ -201,12 +136,7 @@
       "categorie": "istorie",
       "dificultate": "usor",
       "enunt": "Ce oras este asociat cu Acropolele celebre din Grecia?",
-      "variante": [
-        "Atena",
-        "Sparta",
-        "Patras",
-        "Corint"
-      ],
+      "variante": ["Atena", "Sparta", "Patras", "Corint"],
       "raspuns_corect": 0,
       "explicatie": "Acropolele celebre se afla in Atena."
     },
@@ -216,12 +146,7 @@
       "categorie": "cultura",
       "dificultate": "usor",
       "enunt": "Langa ce oras se afla piramidele de la Giza?",
-      "variante": [
-        "Cairo",
-        "Alexandria",
-        "Luxor",
-        "Aswan"
-      ],
+      "variante": ["Cairo", "Alexandria", "Luxor", "Aswan"],
       "raspuns_corect": 0,
       "explicatie": "Giza se afla langa Cairo."
     },
@@ -231,12 +156,7 @@
       "categorie": "capitale",
       "dificultate": "usor",
       "enunt": "Care este capitala Indiei?",
-      "variante": [
-        "New Delhi",
-        "Mumbai",
-        "Kolkata",
-        "Chennai"
-      ],
+      "variante": ["New Delhi", "Mumbai", "Kolkata", "Chennai"],
       "raspuns_corect": 0,
       "explicatie": "New Delhi este capitala Indiei."
     },
@@ -246,12 +166,7 @@
       "categorie": "capitale",
       "dificultate": "usor",
       "enunt": "Care este capitala Rusiei?",
-      "variante": [
-        "Moscova",
-        "Sankt Petersburg",
-        "Kazan",
-        "Soci"
-      ],
+      "variante": ["Moscova", "Sankt Petersburg", "Kazan", "Soci"],
       "raspuns_corect": 0,
       "explicatie": "Moscova este capitala Rusiei."
     },
@@ -261,12 +176,7 @@
       "categorie": "capitale",
       "dificultate": "usor",
       "enunt": "Care este capitala Spaniei?",
-      "variante": [
-        "Madrid",
-        "Barcelona",
-        "Valencia",
-        "Sevilla"
-      ],
+      "variante": ["Madrid", "Barcelona", "Valencia", "Sevilla"],
       "raspuns_corect": 0,
       "explicatie": "Madrid este capitala Spaniei."
     },
@@ -276,12 +186,7 @@
       "categorie": "geografie",
       "dificultate": "usor",
       "enunt": "Ce reprezinta Ecuatorul?",
-      "variante": [
-        "Linia imaginara care imparte Pamantul in emisfera nordica si sudica",
-        "Cel mai lung fluviu",
-        "Un lant muntos",
-        "Un tip de clima"
-      ],
+      "variante": ["Linia imaginara care imparte Pamantul in emisfera nordica si sudica", "Cel mai lung fluviu", "Un lant muntos", "Un tip de clima"],
       "raspuns_corect": 0,
       "explicatie": "Ecuatorul este linia imaginara de la 0 grade latitudine."
     },
@@ -291,14 +196,389 @@
       "categorie": "geografie",
       "dificultate": "usor",
       "enunt": "Care continent are cea mai mare suprafata?",
-      "variante": [
-        "Asia",
-        "Africa",
-        "Europa",
-        "Australia"
-      ],
+      "variante": ["Asia", "Africa", "Europa", "Australia"],
       "raspuns_corect": 0,
       "explicatie": "Asia este cel mai mare continent dupa suprafata."
+    },
+    {
+      "id": "fallback_3",
+      "regiune": "xx",
+      "categorie": "stiinta",
+      "dificultate": "usor",
+      "enunt": "Care este cea mai apropiată stea de Pământ?",
+      "variante": ["Soarele", "Proxima Centauri", "Sirius", "Polaris"],
+      "raspuns_corect": 0,
+      "explicatie": "Soarele este o stea și se află la cea mai mică distanță de Pământ (aproximativ 150 de milioane de kilometri)."
+    },
+    {
+      "id": "fallback_4",
+      "regiune": "xx",
+      "categorie": "literatura",
+      "dificultate": "mediu",
+      "enunt": "Cine a scris celebra piesă de teatru „Romeo și Julieta”?",
+      "variante": ["William Shakespeare", "Charles Dickens", "Mark Twain", "Molière"],
+      "raspuns_corect": 0,
+      "explicatie": "Tragedia „Romeo și Julieta” a fost scrisă la începutul carierei lui William Shakespeare."
+    },
+    {
+      "id": "fallback_5",
+      "regiune": "xx",
+      "categorie": "biologie",
+      "dificultate": "usor",
+      "enunt": "Care este singurul mamifer capabil de zbor controlat (activ)?",
+      "variante": ["Liliacul", "Veverița zburătoare", "Pinguinul", "Cangurul"],
+      "raspuns_corect": 0,
+      "explicatie": "Liliecii sunt singurele mamifere care pot zbura cu adevărat, restul doar planând."
+    },
+    {
+      "id": "fallback_6",
+      "regiune": "xx",
+      "categorie": "arta",
+      "dificultate": "mediu",
+      "enunt": "În ce oraș se află celebrul muzeu Luvru (Louvre)?",
+      "variante": ["Paris", "Londra", "Roma", "New York"],
+      "raspuns_corect": 0,
+      "explicatie": "Muzeul Luvru este situat în inima Parisului și găzduiește tabloul Mona Lisa."
+    },
+    {
+      "id": "fallback_7",
+      "regiune": "xx",
+      "categorie": "chimie",
+      "dificultate": "usor",
+      "enunt": "Care este simbolul chimic pentru apă?",
+      "variante": ["H2O", "CO2", "NaCl", "O2"],
+      "raspuns_corect": 0,
+      "explicatie": "Molecula de apă este formată din doi atomi di hidrogen și unul de oxigen, adică H2O."
+    },
+    {
+      "id": "fallback_8",
+      "regiune": "xx",
+      "categorie": "istorie",
+      "dificultate": "greu",
+      "enunt": "În ce an a început Primul Război Mondial?",
+      "variante": ["1914", "1918", "1939", "1905"],
+      "raspuns_corect": 0,
+      "explicatie": "Primul Război Mondial a izbucnit în anul 1914, în urma atentatului de la Sarajevo."
+    },
+    {
+      "id": "fallback_9",
+      "regiune": "xx",
+      "categorie": "geografie",
+      "dificultate": "mediu",
+      "enunt": "Care este cel mai adânc ocean de pe Pământ?",
+      "variante": ["Oceanul Pacific", "Oceanul Atlantic", "Oceanul Indian", "Oceanul Arctic"],
+      "raspuns_corect": 0,
+      "explicatie": "Oceanul Pacific este atât cel mai mare, cât și cel mai adânc ocean, adăpostind Groapa Marianelor."
+    },
+    {
+      "id": "fallback_10",
+      "regiune": "xx",
+      "categorie": "anatomie",
+      "dificultate": "usor",
+      "enunt": "Care este cel mai mare organ al corpului uman?",
+      "variante": ["Pielea", "Ficatul", "Creierul", "Plămânii"],
+      "raspuns_corect": 0,
+      "explicatie": "Pielea acoperă întreaga suprafață a corpului și este considerată cel mai mare organ."
+    },
+    {
+      "id": "fallback_11",
+      "regiune": "xx",
+      "categorie": "astronomie",
+      "dificultate": "usor",
+      "enunt": "Care este cea mai mare planetă din sistemul nostru solar?",
+      "variante": ["Jupiter", "Saturn", "Neptun", "Pământ"],
+      "raspuns_corect": 0,
+      "explicatie": "Jupiter este o planetă gigant gazoasă și este cea mai mare din sistemul solar."
+    },
+    {
+      "id": "fallback_12",
+      "regiune": "xx",
+      "categorie": "mitologie",
+      "dificultate": "mediu",
+      "enunt": "Cine era zeul suprem în mitologia greacă, conducătorul Olimpului?",
+      "variante": ["Zeus", "Poseidon", "Hades", "Apollo"],
+      "raspuns_corect": 0,
+      "explicatie": "Zeus este zeul cerului și al fulgerelor, fiind considerat regele zeilor olimpieni."
+    },
+    {
+      "id": "fallback_13",
+      "regiune": "xx",
+      "categorie": "muzica",
+      "dificultate": "mediu",
+      "enunt": "Câte clape are, în mod standard, un pian acustic modern?",
+      "variante": ["88", "76", "92", "64"],
+      "raspuns_corect": 0,
+      "explicatie": "Un pian standard are 88 de clape: 52 de clape albe și 36 de clape negre."
+    },
+    {
+      "id": "fallback_14",
+      "regiune": "xx",
+      "categorie": "geografie",
+      "dificultate": "greu",
+      "enunt": "Care este cel mai înalt rând de munți din lume (ca altitudine maximă)?",
+      "variante": ["Himalaya", "Anzi", "Alpi", "Stâncoși"],
+      "raspuns_corect": 0,
+      "explicatie": "Munții Himalaya adăpostesc cele mai înalte vârfuri de pe planetă, inclusiv Everest."
+    },
+    {
+      "id": "fallback_15",
+      "regiune": "xx",
+      "categorie": "film",
+      "dificultate": "usor",
+      "enunt": "Câte premii Oscar a câștigat celebrul film „Titanic” (1997)?",
+      "variante": ["11", "9", "14", "8"],
+      "raspuns_corect": 0,
+      "explicatie": "Titanic deține recordul pentru cele mai multe premii Oscar câștigate de un singur film (11), la egalitate cu Ben-Hur și Stăpânul Inelelor: Întoarcerea Regelui."
+    },
+    {
+      "id": "fallback_16",
+      "regiune": "xx",
+      "categorie": "fizica",
+      "dificultate": "mediu",
+      "enunt": "Cine a formulat Teoria Relativității?",
+      "variante": ["Albert Einstein", "Isaac Newton", "Nikola Tesla", "Galileo Galilei"],
+      "raspuns_corect": 0,
+      "explicatie": "Albert Einstein a publicat Teoria Relativității Restrânse (1905) și Teoria Relativității Generale (1915)."
+    },
+    {
+      "id": "fallback_17",
+      "regiune": "xx",
+      "categorie": "biologie",
+      "dificultate": "mediu",
+      "enunt": "Ce substanță dă plantelor culoarea verde și ajută la fotosinteză?",
+      "variante": ["Clorofila", "Carotenul", "Hemoglobina", "Melanina"],
+      "raspuns_corect": 0,
+      "explicatie": "Clorofila este pigmentul verde esențial pentru absorbția luminii în procesul de fotosinteză."
+    },
+    {
+      "id": "fallback_18",
+      "regiune": "xx",
+      "categorie": "istorie",
+      "dificultate": "mediu",
+      "enunt": "În ce anunț a căzut Zidul Berlinului, marcând un pas major spre unificarea Germaniei?",
+      "variante": ["1989", "1991", "1985", "1993"],
+      "raspuns_corect": 0,
+      "explicatie": "Zidul Berlinului a fost deschis pe 9 noiembrie 1989, ducând la prăbușirea regimurilor comuniste din Europa de Est."
+    },
+    {
+      "id": "fallback_19",
+      "regiune": "xx",
+      "categorie": "chimie",
+      "dificultate": "mediu",
+      "enunt": "Care este cel mai abundent gaz din atmosfera Pământului?",
+      "variante": ["Azotul", "Oxigenul", "Dioxidul de carbon", "Argonul"],
+      "raspuns_corect": 0,
+      "explicatie": "Azotul (N2) reprezintă aproximativ 78% din volumul atmosferei terestre, urmat de oxigen cu ~21%."
+    },
+    {
+      "id": "fallback_20",
+      "regiune": "xx",
+      "categorie": "literatura",
+      "dificultate": "greu",
+      "enunt": "Cine este autorul celebrului roman distopic „1984”?",
+      "variante": ["George Orwell", "Aldous Huxley", "Ray Bradbury", "Franz Kafka"],
+      "raspuns_corect": 0,
+      "explicatie": "Romanul „1984”, care a introdus conceptul de „Fratele cel Mare” (Big Brother), a fost scris de George Orwell și publicat în 1949."
+    },
+    {
+      "id": "fallback_21",
+      "regiune": "xx",
+      "categorie": "geografie",
+      "dificultate": "usor",
+      "enunt": "Care este cel mai lung fluviu din lume?",
+      "variante": ["Nilul", "Amazonul", "Mississippi", "Dunărea"],
+      "raspuns_corect": 0,
+      "explicatie": "Nilul este considerat în mod tradițional cel mai lung fluviu din lume, deși Amazonul deține recordul pentru cel mai mare debit de apă."
+    },
+    {
+      "id": "fallback_22",
+      "regiune": "xx",
+      "categorie": "informatica",
+      "dificultate": "usor",
+      "enunt": "Ce înseamnă acronimul „WWW” în contextul internetului?",
+      "variante": ["World Wide Web", "World Wide Words", "Web World Wide", "World Wide Window"],
+      "raspuns_corect": 0,
+      "explicatie": "WWW vine de la World Wide Web, sistemul de documente de tip hipertext interconectate care pot fi accesate prin internet."
+    },
+    {
+      "id": "fallback_23",
+      "regiune": "xx",
+      "categorie": "sport",
+      "dificultate": "usor",
+      "enunt": "La câți ani se organizează, de regulă, Jocurile Olimpice de Vară?",
+      "variante": ["La fiecare 4 ani", "La fiecare 2 ani", "La fiecare 5 ani", "În fiecare an"],
+      "raspuns_corect": 0,
+      "explicatie": "Jocurile Olimpice moderne, atât cele de vară cât și cele de iarnă, se desfășoară o dată la 4 ani."
+    },
+    {
+      "id": "fallback_24",
+      "regiune": "xx",
+      "categorie": "arta",
+      "dificultate": "mediu",
+      "enunt": "Cine a pictat faimosul tablou „Noaptea înstelată” (The Starry Night)?",
+      "variante": ["Vincent van Gogh", "Pablo Picasso", "Claude Monet", "Salvador Dalí"],
+      "raspuns_corect": 0,
+      "explicatie": "„Noaptea înstelată” este o capodoperă a pictorului olandez post-impresionist Vincent van Gogh, realizată în 1889."
+    },
+    {
+      "id": "fallback_25",
+      "regiune": "xx",
+      "categorie": "gastronomie",
+      "dificultate": "usor",
+      "enunt": "Din ce țară provine faimosul sos „Guacamole”?",
+      "variante": ["Mexic", "Italia", "Spania", "Thailanda"],
+      "raspuns_corect": 0,
+      "explicatie": "Guacamole este un sos pe bază de avocado care își are originile în bucătăria tradițională mexicană."
+    },
+    {
+      "id": "fallback_26",
+      "regiune": "xx",
+      "categorie": "istorie",
+      "dificultate": "usor",
+      "enunt": "Cine a fost primul președinte al Statelor Unite ale Americii?",
+      "variante": ["George Washington", "Abraham Lincoln", "Thomas Jefferson", "John Adams"],
+      "raspuns_corect": 0,
+      "explicatie": "George Washington a fost comandantul Armatei Continentale în Războiul de Independență și primul președinte SUA (1789-1797)."
+    },
+    {
+      "id": "fallback_27",
+      "regiune": "xx",
+      "categorie": "matematica",
+      "dificultate": "usor",
+      "enunt": "Care este valoarea aproximativă a constantei matematice Pi (π)?",
+      "variante": ["3.14", "2.71", "1.61", "3.00"],
+      "raspuns_corect": 0,
+      "explicatie": "Pi reprezintă raportul dintre circumferința unui cerc și diametrul său, având valoarea rotunjită de 3.14."
+    },
+    {
+      "id": "fallback_28",
+      "regiune": "xx",
+      "categorie": "biologie",
+      "dificultate": "greu",
+      "enunt": "Câte camere are inima unui mamifer?",
+      "variante": ["4", "2", "3", "5"],
+      "raspuns_corect": 0,
+      "explicatie": "Inima mamiferelor (inclusiv a omului) și a păsărilor este complet separată în 4 camere: două atrii și două ventricule."
+    },
+    {
+      "id": "fallback_29",
+      "regiune": "xx",
+      "categorie": "geografie",
+      "dificultate": "mediu",
+      "enunt": "Care este cel mai mare deșert din lume (luând în calcul toate tipurile de deșert)?",
+      "variante": ["Deșertul Antarctic", "Deșertul Sahara", "Deșertul Gobi", "Deșertul Arabian"],
+      "raspuns_corect": 0,
+      "explicatie": "Deși Sahara este cel mai mare deșert fierbinte, Antarctica este din punct de vedere tehnic cel mai mare deșert de pe Pământ, fiind clasificat ca deșert polar din cauza lipsei precipitațiilor."
+    },
+    {
+      "id": "fallback_30",
+      "regiune": "xx",
+      "categorie": "anatomie",
+      "dificultate": "mediu",
+      "enunt": "Care este cel mai lung și mai puternic os din corp uman?",
+      "variante": ["Femurul", "Tibia", "Humerusul", "Radiusul"],
+      "raspuns_corect": 0,
+      "explicatie": "Femurul este osul coapsei. El suportă cea mai mare parte a greutății corpului și este cel mai lung os uman."
+    },
+    {
+      "id": "fallback_31",
+      "regiune": "xx",
+      "categorie": "astronomie",
+      "dificultate": "mediu",
+      "enunt": "În cât timp ajunge lumina de la Soare la Pământ?",
+      "variante": ["Aproximativ 8 minute", "Aproximativ 8 secunde", "Aproximativ 1 oră", "Instantaneu"],
+      "raspuns_corect": 0,
+      "explicatie": "Lumina călătorește cu ~300.000 km/s și parcurge distanța de la Soare la Pământ în aproximativ 8 minute și 20 de secunde."
+    },
+    {
+      "id": "fallback_32",
+      "regiune": "xx",
+      "categorie": "literatura",
+      "dificultate": "usor",
+      "enunt": "Cine este personajul principal din romanul „Don Quijote” scris de Miguel de Cervantes?",
+      "variante": ["Don Quijote de la Mancha", "Sancho Panza", "Dulcinea", "Sherlock Holmes"],
+      "raspuns_corect": 0,
+      "explicatie": "Alonso Quijano este numele real al cavalerului idealist cunoscut drept Don Quijote de la Mancha."
+    },
+    {
+      "id": "fallback_33",
+      "regiune": "xx",
+      "categorie": "mitologie",
+      "dificultate": "mediu",
+      "enunt": "În mitologia nordică, cine este zeul tunetului care mânuiește ciocanul Mjölnir?",
+      "variante": ["Thor", "Odin", "Loki", "Heimdall"],
+      "raspuns_corect": 0,
+      "explicatie": "Thor este zeul războiului și al tunetului, fiul lui Odin, renumit pentru ciocanul său fermecat."
+    },
+    {
+      "id": "fallback_34",
+      "regiune": "xx",
+      "categorie": "chimie",
+      "dificultate": "greu",
+      "enunt": "Care este singurul metal care se află în stare lichidă la temperatura camerei?",
+      "variante": ["Mercurul", "Plumbul", "Galiul", "Argintul"],
+      "raspuns_corect": 0,
+      "explicatie": "Mercurul (Hg) are un punct de topire extrem de scăzut (-38.8°C), fiind singurul metal pur lichid în condiții standard de cameră."
+    },
+    {
+      "id": "fallback_35",
+      "regiune": "xx",
+      "categorie": "economie",
+      "dificultate": "usor",
+      "enunt": "Ce monedă unică este folosită oficial de majoritatea statelor membre ale Uniunii Europene?",
+      "variante": ["Euro", "Dolar", "Liră sterlină", "Franc"],
+      "raspuns_corect": 0,
+      "explicatie": "Euro (€) este moneda oficială a Zonei Euro, fiind utilizată ca monedă unică în UE."
+    },
+    {
+      "id": "fallback_36",
+      "regiune": "xx",
+      "categorie": "geografie",
+      "dificultate": "usor",
+      "enunt": "Care este cel mai mic continent din lume ca suprafață terestră?",
+      "variante": ["Australia / Oceania", "Europa", "Antarctica", "America de Sud"],
+      "raspuns_corect": 0,
+      "explicatie": "Australia (sau continentul australian inclus în regiunea Oceania) este cel mai mic continent de pe glob."
+    },
+    {
+      "id": "fallback_37",
+      "regiune": "xx",
+      "categorie": "film",
+      "dificultate": "mediu",
+      "enunt": "Cine a regizat faimoasele serii de filme SF „Războiul Stelelor” (Star Wars)?",
+      "variante": ["George Lucas", "Steven Spielberg", "James Cameron", "Ridley Scott"],
+      "raspuns_corect": 0,
+      "explicatie": "George Lucas este creatorul universului Star Wars și regizorul filmului original lansat în 1977."
+    },
+    {
+      "id": "fallback_38",
+      "regiune": "xx",
+      "categorie": "muzica",
+      "dificultate": "greu",
+      "enunt": "Câte simfonii complete a compus Ludwig van Beethoven?",
+      "variante": ["9", "5", "41", "10"],
+      "raspuns_corect": 0,
+      "explicatie": "Beethoven a compus 9 simfonii finalizate, ultima fiind celebra Simfonie nr. 9 (cu „Oda Bucuriei”)."
+    },
+    {
+      "id": "fallback_39",
+      "regiune": "xx",
+      "categorie": "istorie",
+      "dificultate": "mediu",
+      "enunt": "Ce imperiu antic a construit celebrul monument amfiteatru Colosseum din Roma?",
+      "variante": ["Imperiul Roman", "Imperiul Grec", "Imperiul Bizantin", "Imperiul Persan"],
+      "raspuns_corect": 0,
+      "explicatie": "Colosseumul a fost construit în secolul I d.Hr. sub conducerea împăraților romani din dinastia Flaviilor."
+    },
+    {
+      "id": "fallback_40",
+      "regiune": "xx",
+      "categorie": "stiinta",
+      "dificultate": "usor",
+      "enunt": "Ce forță invizibilă ne ține picioarele pe pământ și guvernează orbitele planetelor?",
+      "variante": ["Gravitația", "Magnetismul", "Frecarea", "Forța centrifugă"],
+      "raspuns_corect": 0,
+      "explicatie": "Gravitația este forța de atracție reciprocă ce acționează între toate corpurile cu masă din univers."
     }
   ]
 }
