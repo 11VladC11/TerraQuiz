@@ -69,7 +69,10 @@ public class manager_quiz : MonoBehaviour
 
         if (intrebare_curenta == null)
         {
-            Debug.LogError("terraquiz: nu exista intrebari");
+            if (ui_manager.instanta != null)
+            {
+                ui_manager.instanta.afiseaza_epuizat(nume_tari.nume(zona.id_regiune));
+            }
             return;
         }
 
@@ -80,6 +83,8 @@ public class manager_quiz : MonoBehaviour
         {
             manager_joc.instanta.stare = stare_joc.quiz;
         }
+
+        camera_focus.Focus(zona);
 
         if (ui != null)
         {

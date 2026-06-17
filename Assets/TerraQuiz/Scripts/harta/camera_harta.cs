@@ -19,9 +19,30 @@ public class camera_harta : MonoBehaviour
 
     private void Update()
     {
+        if (!control_permis())
+        {
+            return;
+        }
+
         misca_camera();
         apropie_camera();
         reseteaza_camera();
+    }
+
+    private bool control_permis()
+    {
+        // Doar pe hartă și doar când camera nu este animată (zoom pe o țară).
+        if (manager_joc.instanta != null && manager_joc.instanta.stare != stare_joc.harta)
+        {
+            return false;
+        }
+
+        if (camera_focus.instanta != null && camera_focus.instanta.activ)
+        {
+            return false;
+        }
+
+        return true;
     }
 
     private void misca_camera()
